@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 18" width="900" height="18" fill="none">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#e11d48" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#fb7185" stop-opacity="0.5"/>
+      <stop offset="75%" stop-color="#e11d48" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="runner" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d6d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff4d6d" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff4d6d" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="40" y="7" width="820" height="4" rx="2"/></clipPath>
+  </defs>
+  <style>.run { animation: slide 3.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; } @keyframes slide { 0% { transform: translateX(-180px); } 100% { transform: translateX(920px); } }</style>
+  <rect x="40" y="8.5" width="820" height="1.2" fill="url(#lineBase)"/>
+  <g clip-path="url(#c)"><rect class="run" x="0" y="7.5" width="160" height="3" rx="1.5" fill="url(#runner)"/></g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 338" width="900" height="338" fill="none">
+  <defs><linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#121015"/><stop offset="100%" stop-color="#0b0a0e"/></linearGradient></defs>
+  <style>.glowBorder { animation: borderPulse 4.5s ease-in-out infinite; } @keyframes borderPulse { 0%, 100% { stroke-opacity: 0.14; } 50% { stroke-opacity: 0.62; } }</style>
+  
+  <g transform="translate(12, 12)">
+    <rect x="0" y="0" width="284" height="150" rx="16" fill="url(#cardBg)" stroke="#272026" stroke-width="1.2"/>
+    <rect class="glowBorder" style="animation-delay:0.00s" x="0" y="0" width="284" height="150" rx="16" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#230d15" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(25, 25)"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#ff4d6d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="34" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="700">Multi-Core Engine</text>
+    <text x="68" y="51" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">sing-box 1.14 &amp; Xray-core</text>
+    <line x1="18" y1="72" x2="266" y2="72" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <text x="18" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">Auto core switch for VLESS Reality,</text>
+    <text x="18" y="118" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">xhttp, VMess, Trojan, SS, Hy2 &amp; TUIC.</text>
+  </g>
+  <g transform="translate(308, 12)">
+    <rect x="0" y="0" width="284" height="150" rx="16" fill="url(#cardBg)" stroke="#272026" stroke-width="1.2"/>
+    <rect class="glowBorder" style="animation-delay:0.45s" x="0" y="0" width="284" height="150" rx="16" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#230d15" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(25, 25)"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#ff4d6d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="34" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="700">Free Built-in Ways</text>
+    <text x="68" y="51" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">No Server Required</text>
+    <line x1="18" y1="72" x2="266" y2="72" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <text x="18" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">Free WARP (12 countries), Firefox VPN</text>
+    <text x="18" y="118" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">(33 countries), Opera, Proton &amp; Tor.</text>
+  </g>
+  <g transform="translate(604, 12)">
+    <rect x="0" y="0" width="284" height="150" rx="16" fill="url(#cardBg)" stroke="#272026" stroke-width="1.2"/>
+    <rect class="glowBorder" style="animation-delay:0.90s" x="0" y="0" width="284" height="150" rx="16" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#230d15" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(25, 25)"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" stroke="#ff4d6d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="34" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="700">4 Routing Modes</text>
+    <text x="68" y="51" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">Per-App &amp; Full TUN</text>
+    <line x1="18" y1="72" x2="266" y2="72" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <text x="18" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">Proxifier-style Per-App driver, Full VPN,</text>
+    <text x="18" y="118" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">System Proxy &amp; Local SOCKS5/HTTP.</text>
+  </g>
+  <g transform="translate(12, 176)">
+    <rect x="0" y="0" width="284" height="150" rx="16" fill="url(#cardBg)" stroke="#272026" stroke-width="1.2"/>
+    <rect class="glowBorder" style="animation-delay:1.35s" x="0" y="0" width="284" height="150" rx="16" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#230d15" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(25, 25)"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#ff4d6d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="34" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="700">Live Health &amp; Stats</text>
+    <text x="68" y="51" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">Real-Time Telemetry</text>
+    <line x1="18" y1="72" x2="266" y2="72" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <text x="18" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">1-second latency charts, exit country flag,</text>
+    <text x="18" y="118" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">live speeds &amp; per-app traffic monitor.</text>
+  </g>
+  <g transform="translate(308, 176)">
+    <rect x="0" y="0" width="284" height="150" rx="16" fill="url(#cardBg)" stroke="#272026" stroke-width="1.2"/>
+    <rect class="glowBorder" style="animation-delay:1.80s" x="0" y="0" width="284" height="150" rx="16" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#230d15" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(25, 25)"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#ff4d6d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="34" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="700">Censorship Resilience</text>
+    <text x="68" y="51" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">Built for Heavy Filtering</text>
+    <line x1="18" y1="72" x2="266" y2="72" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <text x="18" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">SNI Finder, WARP Speed Finder, Auto</text>
+    <text x="18" y="118" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">Failover, Emergency Mode &amp; DNS Tunnel.</text>
+  </g>
+  <g transform="translate(604, 176)">
+    <rect x="0" y="0" width="284" height="150" rx="16" fill="url(#cardBg)" stroke="#272026" stroke-width="1.2"/>
+    <rect class="glowBorder" style="animation-delay:2.25s" x="0" y="0" width="284" height="150" rx="16" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+    <rect x="18" y="18" width="38" height="38" rx="10" fill="#230d15" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1"/>
+    <g transform="translate(25, 25)"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9" stroke="#ff4d6d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="34" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="700">Smart Subscriptions</text>
+    <text x="68" y="51" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">Panels &amp; LAN Share</text>
+    <line x1="18" y1="72" x2="266" y2="72" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <text x="18" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">Auto-updating subs, BPB Panel, Clash/</text>
+    <text x="18" y="118" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12.5">JSON configs, Geo bypass &amp; LAN Share.</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" fill="none">
+  <defs>
+    <linearGradient id="dBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#140c11"/><stop offset="100%" stop-color="#0b0a0f"/></linearGradient>
+    <radialGradient id="dGlow" cx="15%" cy="50%" r="35%"><stop offset="0%" stop-color="#e11d48" stop-opacity="0.28"/><stop offset="100%" stop-color="#0b0a0f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>.heartBeat { animation: hb 1.8s ease-in-out infinite; transform-origin: 54px 60px; } @keyframes hb { 0%, 100% { transform: scale(1); } 20% { transform: scale(1.14); } 40% { transform: scale(1); } 60% { transform: scale(1.09); } }</style>
+  <rect x="2" y="2" width="896" height="116" rx="18" fill="url(#dBg)" stroke="#e11d48" stroke-opacity="0.38" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="116" rx="18" fill="url(#dGlow)"/>
+  <circle cx="54" cy="60" r="24" fill="#290c17" stroke="#e11d48" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path class="heartBeat" d="M54 69.5l-1.4-1.3C47.4 63.6 44 60.5 44 56.7 44 53.6 46.4 51.2 49.5 51.2c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1 3.1 0 5.5 2.4 5.5 5.5 0 3.8-3.4 6.9-8.6 11.5L54 69.5z" fill="#ff4d6d"/>
+  <text x="96" y="53" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21" font-weight="800">Support Oryx Omni</text>
+  <text x="96" y="77" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13">100% Free, Open-Source &amp; Ad-Free across Windows &amp; Linux.</text>
+  <g transform="translate(656, 26)">
+    <rect x="0" y="0" width="214" height="28" rx="14" fill="#1b1117" stroke="#e11d48" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3.5" fill="#10b981"/>
+    <text x="28" y="18" fill="#e4e4e7" font-family="'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="600">USDT • TRX • BTC Accepted</text>
+  </g>
+  <g transform="translate(656, 64)">
+    <rect x="0" y="0" width="214" height="28" rx="14" fill="#14141a" stroke="#3f3f46" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3.5" fill="#ff4d6d"/>
+    <text x="28" y="18" fill="#fda4af" font-family="'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="600">Active v3.3.3 Updates</text>
+  </g>
+</svg>

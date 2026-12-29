@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" fill="none">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0e0c12"/><stop offset="100%" stop-color="#09080c"/></linearGradient>
+    <linearGradient id="coreBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1e0b12"/><stop offset="100%" stop-color="#11090e"/></linearGradient>
+    <linearGradient id="nodeBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#151319"/><stop offset="100%" stop-color="#0d0c11"/></linearGradient>
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#e11d48" stop-opacity="0.32"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .flowLine { stroke-dasharray: 6 6; animation: dashMove 1.15s linear infinite; }
+    .corePulse { animation: coreGlow 3.2s ease-in-out infinite; }
+    .haloPulse { animation: haloBreath 3.2s ease-in-out infinite; transform-origin: 430px 156px; }
+    @keyframes dashMove { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+    @keyframes coreGlow { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 0.95; } }
+    @keyframes haloBreath { 0%, 100% { opacity: 0.55; transform: scale(0.95); } 50% { opacity: 1; transform: scale(1.07); } }
+  </style>
+  <rect x="2" y="2" width="896" height="292" rx="20" fill="url(#panelBg)" stroke="#e11d48" stroke-opacity="0.25" stroke-width="1.3"/>
+  <text x="450" y="34" text-anchor="middle" fill="#a1a1aa" font-family="'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="3">ENCRYPTED MULTI-CORE ROUTING PIPELINE</text>
+  <ellipse class="haloPulse" cx="430" cy="156" rx="155" ry="96" fill="url(#coreHalo)"/>
+  <path d="M 224 156 L 318 156" stroke="#e11d48" stroke-width="2" stroke-opacity="0.8" class="flowLine"/>
+  <path d="M 542 134 C 584 134, 588 86, 632 86" stroke="#ff4d6d" stroke-width="1.8" stroke-opacity="0.75" class="flowLine"/>
+  <path d="M 542 156 L 632 156" stroke="#e11d48" stroke-width="1.8" stroke-opacity="0.85" class="flowLine"/>
+  <path d="M 542 178 C 584 178, 588 226, 632 226" stroke="#fb7185" stroke-width="1.8" stroke-opacity="0.75" class="flowLine"/>
+  <circle r="3.5" fill="#ff4d6d" filter="url(#dotGlow)"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 224 156 L 318 156"/></circle>
+  <circle r="3.2" fill="#fda4af" filter="url(#dotGlow)"><animateMotion dur="1.9s" repeatCount="indefinite" path="M 542 134 C 584 134, 588 86, 632 86"/></circle>
+  <circle r="3.2" fill="#ff4d6d" filter="url(#dotGlow)"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 542 156 L 632 156"/></circle>
+  <circle r="3.2" fill="#fb7185" filter="url(#dotGlow)"><animateMotion dur="2.1s" repeatCount="indefinite" path="M 542 178 C 584 178, 588 226, 632 226"/></circle>
+  <g transform="translate(36, 102)">
+    <rect x="0" y="0" width="188" height="108" rx="14" fill="url(#nodeBg)" stroke="#3f2730" stroke-width="1.2"/>
+    <circle cx="94" cy="28" r="12" fill="#230d15" stroke="#e11d48" stroke-opacity="0.5"/>
+    <rect x="87" y="22" width="14" height="10" rx="2" stroke="#ff4d6d" stroke-width="1.4" fill="none"/>
+    <line x1="91" y1="35" x2="97" y2="35" stroke="#ff4d6d" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="94" y="62" text-anchor="middle" fill="#fafafa" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700">Oryx Omni UI</text>
+    <text x="94" y="80" text-anchor="middle" fill="#fb7185" font-family="'Cascadia Mono', Consolas, monospace" font-size="10.5">Electron + React</text>
+    <text x="94" y="96" text-anchor="middle" fill="#71717a" font-family="'Segoe UI', sans-serif" font-size="10.5">Per-App • Tray • Stats</text>
+  </g>
+  <g transform="translate(318, 86)">
+    <rect class="corePulse" x="0" y="0" width="224" height="140" rx="16" fill="url(#coreBg)" stroke="#e11d48" stroke-width="1.8"/>
+    <circle cx="112" cy="34" r="16" fill="#2b0c17" stroke="#ff4d6d" stroke-width="1.2"/>
+    <path d="M112 24l8 5v10l-8 5-8-5V29l8-5z" stroke="#ff4d6d" stroke-width="1.6" fill="none"/>
+    <text x="112" y="74" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800">Oryx Omni Engine</text>
+    <text x="112" y="94" text-anchor="middle" fill="#fda4af" font-family="'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="600">sing-box + Xray-core</text>
+    <text x="112" y="112" text-anchor="middle" fill="#a1a1aa" font-family="'Segoe UI', sans-serif" font-size="11">Aether • Tor • Proton • Lantern</text>
+    <text x="112" y="128" text-anchor="middle" fill="#71717a" font-family="'Cascadia Mono', Consolas, monospace" font-size="10">FakeIP DNS • Auto Failover</text>
+  </g>
+  <g transform="translate(632, 56)">
+    <rect x="0" y="0" width="232" height="60" rx="12" fill="url(#nodeBg)" stroke="#3f2730" stroke-width="1.2"/>
+    <circle cx="22" cy="30" r="4" fill="#ff4d6d"/>
+    <text x="36" y="27" fill="#fafafa" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">VLESS / Reality / xhttp</text>
+    <text x="36" y="45" fill="#a1a1aa" font-family="'Cascadia Mono', Consolas, monospace" font-size="10.5">VMess • Trojan • Shadowsocks</text>
+  </g>
+  <g transform="translate(632, 126)">
+    <rect x="0" y="0" width="232" height="60" rx="12" fill="url(#nodeBg)" stroke="#3f2730" stroke-width="1.2"/>
+    <circle cx="22" cy="30" r="4" fill="#10b981"/>
+    <text x="36" y="27" fill="#fafafa" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">WARP / Hysteria2 / TUIC</text>
+    <text x="36" y="45" fill="#a1a1aa" font-family="'Cascadia Mono', Consolas, monospace" font-size="10.5">MASQUE • WireGuard • Proton</text>
+  </g>
+  <g transform="translate(632, 196)">
+    <rect x="0" y="0" width="232" height="60" rx="12" fill="url(#nodeBg)" stroke="#3f2730" stroke-width="1.2"/>
+    <circle cx="22" cy="30" r="4" fill="#fb7185"/>
+    <text x="36" y="27" fill="#fafafa" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Psiphon / Firefox / Tor</text>
+    <text x="36" y="45" fill="#a1a1aa" font-family="'Cascadia Mono', Consolas, monospace" font-size="10.5">Opera • VeePN • Lantern • DNS</text>
+  </g>
+  <rect x="280" y="274" width="340" height="3" rx="1.5" fill="#271920"/>
+  <rect x="380" y="274" width="140" height="3" rx="1.5" fill="#e11d48" fill-opacity="0.75">
+    <animate attributeName="x" values="280;480;280" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

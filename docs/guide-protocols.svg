@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" fill="none">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0d0a10"/><stop offset="100%" stop-color="#07070b"/></linearGradient>
+    <linearGradient id="layerTop" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2a0d19"/><stop offset="100%" stop-color="#140910"/></linearGradient>
+    <linearGradient id="layerMid" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1220"/><stop offset="100%" stop-color="#0f0c14"/></linearGradient>
+    <linearGradient id="layerBot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0c1d18"/><stop offset="100%" stop-color="#091110"/></linearGradient>
+    <radialGradient id="stackGlow" cx="24%" cy="54%" r="34%"><stop offset="0%" stop-color="#e11d48" stop-opacity="0.34"/><stop offset="100%" stop-color="#07070b" stop-opacity="0"/></radialGradient>
+    <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .iso1 { animation: isoLev 4.6s ease-in-out infinite; }
+    .iso2 { animation: isoLev 4.6s ease-in-out 0.6s infinite; }
+    .iso3 { animation: isoLev 4.6s ease-in-out 1.2s infinite; }
+    .iso4 { animation: isoLev 4.6s ease-in-out 1.8s infinite; }
+    .wire { stroke-dasharray: 5 5; animation: wireFlow 1.2s linear infinite; }
+    @keyframes isoLev { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes wireFlow { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+  </style>
+
+  <rect x="2" y="2" width="896" height="346" rx="20" fill="url(#pBg)" stroke="#e11d48" stroke-opacity="0.32" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="346" rx="20" fill="url(#stackGlow)"/>
+  <text x="450" y="32" text-anchor="middle" fill="#fda4af" font-family="'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="3">3D PROTOCOL ENGINES &amp; UPSTREAM CORES ARCHITECTURE</text>
+
+  <!-- LEFT: 3D Isometric Floating Core Stack (4 stacked isometric diamonds!) -->
+  <!-- Layer 4 (Bottom): Native Go & Tor -->
+  <g class="iso4">
+    <polygon points="185,222 295,256 185,290 75,256" fill="url(#layerBot)" stroke="#10b981" stroke-opacity="0.7" stroke-width="1.5"/>
+    <polygon points="75,256 185,290 185,302 75,268" fill="#06221a" stroke="#10b981" stroke-opacity="0.35"/>
+    <polygon points="295,256 185,290 185,302 295,268" fill="#041510" stroke="#10b981" stroke-opacity="0.35"/>
+    <text x="185" y="261" text-anchor="middle" fill="#6ee7b7" font-family="'Cascadia Mono', monospace" font-size="11.5" font-weight="700">TOR + GO STACK</text>
+  </g>
+  <!-- Layer 3: Aether + Psiphon -->
+  <g class="iso3">
+    <polygon points="185,172 295,206 185,240 75,206" fill="url(#layerMid)" stroke="#f59e0b" stroke-opacity="0.65" stroke-width="1.5"/>
+    <polygon points="75,206 185,240 185,252 75,218" fill="#231607" stroke="#f59e0b" stroke-opacity="0.3"/>
+    <polygon points="295,206 185,240 185,252 295,218" fill="#170f05" stroke="#f59e0b" stroke-opacity="0.3"/>
+    <text x="185" y="211" text-anchor="middle" fill="#fcd34d" font-family="'Cascadia Mono', monospace" font-size="11.5" font-weight="700">AETHER WARP</text>
+  </g>
+  <!-- Layer 2: Xray-core -->
+  <g class="iso2">
+    <polygon points="185,122 295,156 185,190 75,156" fill="url(#layerMid)" stroke="#fb7185" stroke-opacity="0.72" stroke-width="1.5"/>
+    <polygon points="75,156 185,190 185,202 75,168" fill="#290c18" stroke="#fb7185" stroke-opacity="0.35"/>
+    <polygon points="295,156 185,190 185,202 295,168" fill="#1a0810" stroke="#fb7185" stroke-opacity="0.35"/>
+    <text x="185" y="161" text-anchor="middle" fill="#fda4af" font-family="'Cascadia Mono', monospace" font-size="11.5" font-weight="700">XRAY-CORE</text>
+  </g>
+  <!-- Layer 1 (Top): sing-box 1.14 -->
+  <g class="iso1">
+    <polygon points="185,72 295,106 185,140 75,106" fill="url(#layerTop)" stroke="#ff4d6d" stroke-width="1.8" filter="url(#pGlow)"/>
+    <polygon points="75,106 185,140 185,152 75,118" fill="#3b091a" stroke="#ff4d6d" stroke-opacity="0.45"/>
+    <polygon points="295,106 185,140 185,152 295,118" fill="#240610" stroke="#ff4d6d" stroke-opacity="0.45"/>
+    <text x="185" y="111" text-anchor="middle" fill="#ffffff" font-family="'Cascadia Mono', monospace" font-size="12" font-weight="800">SING-BOX 1.14</text>
+  </g>
+
+  <!-- Animated Connector Beams from Isometric Stack to 4 Protocol Groups -->
+  <path d="M 300 106 L 372 82"  stroke="#ff4d6d" stroke-width="1.6" class="wire"/>
+  <path d="M 300 156 L 372 152" stroke="#fb7185" stroke-width="1.6" class="wire"/>
+  <path d="M 300 206 L 372 222" stroke="#f59e0b" stroke-width="1.6" class="wire"/>
+  <path d="M 300 256 L 372 292" stroke="#10b981" stroke-width="1.6" class="wire"/>
+  <circle r="3.4" fill="#ff4d6d" filter="url(#pGlow)"><animateMotion dur="1.4s" repeatCount="indefinite" path="M 300 106 L 372 82"/></circle>
+  <circle r="3.4" fill="#fda4af" filter="url(#pGlow)"><animateMotion dur="1.6s" repeatCount="indefinite" path="M 300 156 L 372 152"/></circle>
+  <circle r="3.4" fill="#fcd34d" filter="url(#pGlow)"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 300 206 L 372 222"/></circle>
+  <circle r="3.4" fill="#34d399" filter="url(#pGlow)"><animateMotion dur="2.0s" repeatCount="indefinite" path="M 300 256 L 372 292"/></circle>
+
+  <!-- RIGHT: 4 Protocol Detail Bars -->
+  <g transform="translate(376, 54)">
+    <rect x="0" y="0" width="490" height="58" rx="12" fill="#130f16" stroke="#ff4d6d" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="800">sing-box 1.14  <tspan fill="#ff4d6d" font-size="11" font-family="'Cascadia Mono', monospace">(SagerNet • GPL-3.0)</tspan></text>
+    <text x="16" y="44" fill="#a1a1aa" font-family="'Cascadia Mono', monospace" font-size="11">VLESS • VMess • Trojan • Shadowsocks • Hysteria2 • TUIC • TUN/DNS</text>
+  </g>
+  <g transform="translate(376, 124)">
+    <rect x="0" y="0" width="490" height="58" rx="12" fill="#130f16" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="800">Xray-core  <tspan fill="#fda4af" font-size="11" font-family="'Cascadia Mono', monospace">(XTLS • MPL-2.0)</tspan></text>
+    <text x="16" y="44" fill="#a1a1aa" font-family="'Cascadia Mono', monospace" font-size="11">VLESS xhttp • VLESS Encryption • Reality Fragment • HTTP Header</text>
+  </g>
+  <g transform="translate(376, 194)">
+    <rect x="0" y="0" width="490" height="58" rx="12" fill="#130f16" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="800">Aether + Psiphon + Hello  <tspan fill="#fcd34d" font-size="11" font-family="'Cascadia Mono', monospace">(CluvexStudio • AGPL-3.0)</tspan></text>
+    <text x="16" y="44" fill="#a1a1aa" font-family="'Cascadia Mono', monospace" font-size="11">Cloudflare WARP / WARP+ (MASQUE/WG) • OOB SNI Hiding • 12 Countries</text>
+  </g>
+  <g transform="translate(376, 264)">
+    <rect x="0" y="0" width="490" height="58" rx="12" fill="#130f16" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="800">Tor + Native Go Helpers  <tspan fill="#6ee7b7" font-size="11" font-family="'Cascadia Mono', monospace">(Tor / gVisor / Radiance / mhrv)</tspan></text>
+    <text x="16" y="44" fill="#a1a1aa" font-family="'Cascadia Mono', monospace" font-size="11">Firefox • Proton • Lantern • Opera • VeePN • 1VPN • Tor • DNS/Google</text>
+  </g>
+</svg>
