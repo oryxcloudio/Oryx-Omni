@@ -1,0 +1,68 @@
+appId: app.oryxomni.client
+productName: Oryx Omni
+copyright: Copyright (C) 2026 oryxcloudio. Based on Bridge by m4hdisa. GPL-3.0-or-later
+directories:
+  output: dist
+files:
+  - out/main/**/*
+  - out/preload/**/*
+  - out/renderer/**/*
+  - package.json
+electronLanguages:
+  - en-US
+  - fa
+compression: maximum
+extraResources:
+  - from: resources/core
+    to: core
+  - from: resources/xray
+    to: xray
+  - from: resources/aether
+    to: aether
+  - from: resources/fox
+    to: fox
+  - from: resources/rules
+    to: rules
+  - from: resources/perapp
+    to: perapp
+  - from: resources/hello
+    to: hello
+  - from: resources/free
+    to: free
+  - from: resources/tor
+    to: tor
+  - from: resources/lantern
+    to: lantern
+  - from: resources/proton
+    to: proton
+  - from: resources/ownways
+    to: ownways
+  - from: resources/icon.png
+    to: icon.png
+  - from: resources/sni.txt
+    to: sni.txt
+win:
+  target:
+    - nsis
+  icon: resources/icon.ico
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  include: build/installer.nsh
+  shortcutName: Oryx Omni
+  artifactName: Oryx-Omni-Update-${version}.${ext}
+linux:
+  target:
+    - AppImage
+    - deb
+  icon: resources/icon.png
+  category: Network
+  maintainer: oryxcloudio <https://github.com/oryxcloudio/Oryx-Omni>
+  executableName: oryx-omni
+appImage:
+  artifactName: Oryx-Omni-${version}-linux-x86_64.AppImage
+deb:
+  artifactName: Oryx-Omni-${version}-linux-amd64.deb

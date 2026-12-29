@@ -1,0 +1,246 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@font-face {
+  font-family: 'Geist';
+  src: url('./assets/fonts/Geist-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./assets/fonts/GeistMono-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/*
+ * Oryx Omni theme: Ruby on Obsidian — deep obsidian surfaces, luminous crimson accents,
+ * frosted dark glass cards, and fluid spring-like animations.
+ */
+:root {
+  --radius: 0.875rem;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --background: oklch(0.105 0.006 18);
+  --foreground: oklch(0.98 0.003 20);
+  --card: oklch(0.148 0.009 18);
+  --card-foreground: oklch(0.98 0.003 20);
+  --popover: oklch(0.168 0.011 18);
+  --popover-foreground: oklch(0.98 0.003 20);
+
+  --primary: oklch(0.545 0.235 22); /* Ruby Crimson */
+  --primary-deep: oklch(0.38 0.185 22); /* Deep Crimson */
+  --primary-foreground: oklch(0.99 0.003 20);
+  --brand: oklch(0.69 0.205 20); /* Luminous Ruby */
+
+  --secondary: oklch(0.215 0.012 18);
+  --secondary-foreground: oklch(0.975 0.004 20);
+  --muted: oklch(0.195 0.009 18);
+  --muted-foreground: oklch(0.68 0.012 18);
+  --accent: oklch(0.235 0.028 20);
+  --accent-foreground: oklch(0.985 0.004 20);
+  --destructive: oklch(0.61 0.23 25);
+
+  --border: oklch(0.68 0.12 20 / 15%);
+  --input: oklch(1 0 0 / 13%);
+  --ring: oklch(0.56 0.23 22);
+
+  --success: oklch(0.75 0.165 152);
+  --warning: oklch(0.82 0.15 82);
+  --info: oklch(0.74 0.13 210);
+
+  --sidebar: oklch(0.088 0.007 18);
+  --sidebar-foreground: oklch(0.87 0.006 20);
+  --sidebar-accent: oklch(0.185 0.032 20);
+  --sidebar-border: oklch(0.65 0.14 20 / 13%);
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Yekan Bakh', 'Segoe UI Variable Text', 'Segoe UI', 'Microsoft YaHei UI', 'Noto Sans CJK SC', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', 'Cascadia Mono', Consolas, ui-monospace, monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-brand: var(--brand);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-border: var(--sidebar-border);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body,
+  #root {
+    @apply h-full;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(660px 440px at 88% -8%, oklch(0.5 0.22 22 / 15%), transparent 68%),
+      radial-gradient(540px 380px at 12% 108%, oklch(0.45 0.2 22 / 11%), transparent 70%);
+    background-attachment: fixed;
+    font-feature-settings: 'tnum' 0;
+    letter-spacing: -0.006em;
+  }
+  .tabular,
+  code,
+  kbd,
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--primary) 40%, transparent);
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: oklch(0.7 0.1 22 / 18%);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: padding-box;
+    transition: background-color 220ms var(--ease-smooth);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.62 0.2 22 / 45%);
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes loading-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.28;
+    transform: translateY(0) scale(0.84);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-2.5px) scale(1.04);
+  }
+}
+@utility animate-loading-dot {
+  animation: loading-dot 1.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Fluid page entrance: soft upward glide with subtle settle */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@utility animate-page-in {
+  animation: page-in 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Gentle breathing halo for the connect core */
+@keyframes omni-breathe {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+@utility animate-omni-breathe {
+  animation: omni-breathe 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+[dir='rtl'] *,
+[dir='rtl'] *::before,
+[dir='rtl'] *::after {
+  letter-spacing: 0 !important;
+}
+[dir='rtl'] :is(.lucide-arrow-right, .lucide-arrow-left, .lucide-chevron-right, .lucide-chevron-left, .lucide-panel-left-open, .lucide-panel-left-close) {
+  transform: scaleX(-1);
+}
+
+@keyframes path-flow {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(200%);
+  }
+}
+@keyframes path-flow-rtl {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-200%);
+  }
+}
+@utility animate-path-flow {
+  inset-inline-start: 0;
+  transform: translateX(-100%);
+  animation: path-flow 2.1s cubic-bezier(0.45, 0, 0.55, 1) infinite backwards;
+  [dir='rtl'] & {
+    transform: translateX(100%);
+    animation-name: path-flow-rtl;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+    transform: translateX(80%);
+    [dir='rtl'] & {
+      transform: translateX(-80%);
+    }
+  }
+}
